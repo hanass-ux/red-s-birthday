@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RED'S 17TH BASH 💿</title>
+    <style>
+        /* Y2K Glitter Background */
+        body {
+            background-color: #ff007f;
+            background-image: url('https://www.transparenttextures.com/patterns/glitter.png');
+            color: #fff;
+            font-family: "Comic Sans MS", "Arial", sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            overflow-x: hidden;
+            text-shadow: 2px 2px #000;
+        }
+
+        /* The Animated CD */
+        .cd-container {
+            position: relative;
+            width: 350px;
+            height: 350px;
+            margin: 20px;
+        }
+
+        .cd-image {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #e2e2e2 0%, #dbdbdb 50%, #d1d1d1 51%, #fefefe 100%);
+            box-shadow: 0 0 20px rgba(0,0,0,0.5), inset 0 0 50px rgba(255,255,255,0.5);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            animation: spin 4s linear infinite;
+            border: 2px solid #333;
+        }
+
+        .cd-center {
+            width: 60px;
+            height: 60px;
+            background: #ffb6c1;
+            border-radius: 50%;
+            border: 5px solid #fff;
+            z-index: 10;
+        }
+
+        /* CD Text Styling */
+        .cd-content {
+            position: absolute;
+            text-align: center;
+            pointer-events: none;
+            color: #ff007f;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        @keyframes spin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        /* Floating Stars */
+        .star {
+            position: absolute;
+            font-size: 2rem;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(20deg); }
+        }
+
+        /* Header Text */
+        h1 {
+            font-size: 3rem;
+            color: #00ffff;
+            -webkit-text-stroke: 1px #ff00ff;
+            filter: drop-shadow(4px 4px 0px #000);
+            margin-bottom: 5px;
+        }
+
+        .details {
+            background: rgba(0, 0, 0, 0.7);
+            padding: 15px;
+            border: 3px dashed #00ffff;
+            border-radius: 15px;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        /* Music Player UI */
+        .player-box {
+            margin-top: 20px;
+            background: #333;
+            padding: 10px;
+            border-radius: 50px;
+            border: 2px solid #fff;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="star" style="top:10%; left:10%;">⭐</div>
+    <div class="star" style="top:20%; right:15%;">✨</div>
+    <div class="star" style="bottom:10%; left:20%;">💖</div>
+
+    <h1>Happy 17th Birthday, Red!</h1>
+    <p style="font-size: 1.5rem; color: #ffeb3b;">~* The Ultimate Y2K Bash *~</p>
+
+    <div class="cd-container">
+        <div class="cd-image">
+            <div class="cd-center"></div>
+            <div class="cd-content">
+                <p>RED'S MIX<br>VOL. 17</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="details">
+        <p>📅 <b>DATE:</b> FEB 6th, 2027</p>
+        <p>📍 <b>WHERE:</b> The Server / 123 Address St.</p>
+        <p>⏰ <b>TIME:</b> 7PM - 12AM</p>
+        <p>🍕 <b>VIBE:</b> ORIGINAL Y2K HITS + FOOD & DRINKS</p>
+    </div>
+
+    <div class="player-box">
+        <audio controls autoplay loop>
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </div>
+
+    <p style="margin-top: 20px; font-size: 0.8rem;">click play for those 2000s vibes! 💿</p>
+
+</body>
+</html>
